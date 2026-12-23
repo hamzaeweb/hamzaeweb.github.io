@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hamza | Full Stack Web Developer</title>
+    <meta name="description" content="Hamza is a Full Stack Web Developer working with clients worldwide to build modern, responsive business websites, e-commerce stores, landing pages, and custom web applications.">
+    <meta name="author" content="Hamza">
+    <meta name="theme-color" content="#060913">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Hamza | Full Stack Web Developer">
+    <meta property="og:description" content="Modern websites, e-commerce stores, landing pages, and custom web applications crafted by Hamza for clients worldwide.">
+
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='4' y1='4' x2='44' y2='44' gradientUnits='userSpaceOnUse'%3E%3Cstop stop-color='%2306b6d4'/%3E%3Cstop offset='1' stop-color='%232563eb'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M24 4L9 13V19L24 10L35 16.5L39 14L24 4Z' fill='url(%23g)'/%3E%3Cpath d='M9 26L24 17L39 26V32L24 23L9 32V26Z' fill='url(%23g)'/%3E%3Cpath d='M9 35L24 44L39 35V29L24 38L9 29V35Z' fill='url(%23g)'/%3E%3Crect x='21.5' y='25.5' width='5' height='5' transform='rotate(45 24 28)' fill='%2306b6d4'/%3E%3Crect x='38' y='8' width='4' height='4' fill='%2306b6d4'/%3E%3C/svg%3E">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=2">
+    <script src="script.js?v=2" defer></script>
+</head>
+<body>
+
+    <div class="preloader" id="preloader" aria-hidden="true">
+        <div class="preloader-inner">
+            <span class="preloader-brand">HAMZA<span class="accent">.</span></span>
+            <div class="preloader-bar"><span></span></div>
+        </div>
+    </div>
+
+    <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+    <header class="navbar" id="navbar">
+        <nav class="container nav-inner" aria-label="Main navigation">
+            <a href="#home" class="brand">
+                <svg class="brand-logo-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="38" height="38" fill="none" aria-hidden="true">
+                    <defs>
+                        <linearGradient id="hzGrad" x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+                            <stop stop-color="#22d3ee"/>
+                            <stop offset="1" stop-color="#2563eb"/>
+                        </linearGradient>
+                    </defs>
+                    <path d="M24 4L9 13V19L24 10L35 16.5L39 14L24 4Z" fill="url(#hzGrad)"/>
+                    <path d="M9 26L24 17L39 26V32L24 23L9 32V26Z" fill="url(#hzGrad)"/>
+                    <path d="M9 35L24 44L39 35V29L24 38L9 29V35Z" fill="url(#hzGrad)"/>
+                    <rect x="21.5" y="25.5" width="5" height="5" transform="rotate(45 24 28)" fill="#22d3ee"/>
+                    <rect x="38" y="8" width="4" height="4" fill="#22d3ee"/>
+                    <rect x="42" y="13" width="3" height="3" fill="#38bdf8"/>
+                </svg>
+                <span class="brand-name">HAMZA<span class="accent">.</span></span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navMenu">
+                <span></span><span></span><span></span>
+            </button>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact" class="nav-cta">Let's Talk ↗</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="hero" id="home">
+            <div class="hero-bg-grid" aria-hidden="true"></div>
+            <div class="hero-orb hero-orb-1" aria-hidden="true"></div>
+            <div class="hero-orb hero-orb-2" aria-hidden="true"></div>
+
+            <div class="container hero-container">
+                <div class="hero-text reveal">
+                    <span class="eyebrow">
+                        <span class="pulse-dot" aria-hidden="true"></span>
+                        FULL STACK WEB DEVELOPER · WORLDWIDE
+                    </span>
+                    <h1 class="hero-display">HAMZA<span class="accent">.</span></h1>
+                    <p class="hero-subtitle">
+                        Building modern, responsive websites, e-commerce stores, and custom web applications designed to help businesses grow globally.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary">View My Projects <span aria-hidden="true">↗</span></a>
+                        <a href="#contact" class="btn btn-outline">Contact Me</a>
+                    </div>
+                </div>
+
+                <div class="hero-visual reveal">
+                    <div class="code-card">
+                        <div class="code-card-header">
+                            <div class="window-dots" aria-hidden="true">
+                                <span class="dot red"></span>
+                                <span class="dot yellow"></span>
+                                <span class="dot green"></span>
+                            </div>
+                        </div>
+                        <div class="code-scroll-window">
+                            <div class="code-scroll-track">
+<pre><code><span class="c-keyword">const</span> <span class="c-var">developer</span> = {
+  <span class="c-key">name</span>: <span class="c-str">"Hamza"</span>,
+  <span class="c-key">role</span>: <span class="c-str">"Full Stack Web Developer"</span>,
+  <span class="c-key">reach</span>: <span class="c-str">"Worldwide Clients"</span>,
+  <span class="c-key">stack</span>: [
+    <span class="c-str">"HTML5"</span>, <span class="c-str">"CSS3"</span>, <span class="c-str">"JavaScript"</span>,
+    <span class="c-str">"PHP"</span>, <span class="c-str">"MySQL"</span>, <span class="c-str">"WordPress"</span>
+  ],
+  <span class="c-key">standard</span>: <span class="c-str">"Clean, Fast &amp; Scalable"</span>
+};
+
+<span class="c-keyword">function</span> <span class="c-fn">buildProject</span>(<span class="c-var">vision</span>) {
+  <span class="c-keyword">return</span> {
+    <span class="c-key">design</span>: <span class="c-str">"Modern &amp; Responsive"</span>,
+    <span class="c-key">performance</span>: <span class="c-str">"Optimized for Growth"</span>,
+    <span class="c-key">delivery</span>: <span class="c-str">"Global Ready"</span>
+  };
+}
+
+<span class="c-comment">// Crafting digital experiences globally</span>
+<span class="c-fn">buildProject</span>(<span class="c-str">"Your Next Website"</span>);</code></pre>
+<pre aria-hidden="true"><code><span class="c-keyword">const</span> <span class="c-var">developer</span> = {
+  <span class="c-key">name</span>: <span class="c-str">"Hamza"</span>,
+  <span class="c-key">role</span>: <span class="c-str">"Full Stack Web Developer"</span>,
+  <span class="c-key">reach</span>: <span class="c-str">"Worldwide Clients"</span>,
+  <span class="c-key">stack</span>: [
+    <span class="c-str">"HTML5"</span>, <span class="c-str">"CSS3"</span>, <span class="c-str">"JavaScript"</span>,
+    <span class="c-str">"PHP"</span>, <span class="c-str">"MySQL"</span>, <span class="c-str">"WordPress"</span>
+  ],
+  <span class="c-key">standard</span>: <span class="c-str">"Clean, Fast &amp; Scalable"</span>
+};
+
+<span class="c-keyword">function</span> <span class="c-fn">buildProject</span>(<span class="c-var">vision</span>) {
+  <span class="c-keyword">return</span> {
+    <span class="c-key">design</span>: <span class="c-str">"Modern &amp; Responsive"</span>,
+    <span class="c-key">performance</span>: <span class="c-str">"Optimized for Growth"</span>,
+    <span class="c-key">delivery</span>: <span class="c-str">"Global Ready"</span>
+  };
+}
+
+<span class="c-comment">// Crafting digital experiences globally</span>
+<span class="c-fn">buildProject</span>(<span class="c-str">"Your Next Website"</span>);</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-light" id="about">
+            <div class="container">
+                <div class="about-layout reveal">
+                    <span class="section-eyebrow">01 / ABOUT ME</span>
+                    <h2 class="section-title-dark">Crafting clean, reliable digital solutions for <span class="accent-dark">modern businesses.</span></h2>
+                    <p class="about-lead">
+                        I'm Hamza, a Full Stack Web Developer working with clients worldwide. I build fast, responsive, and user-friendly websites that help businesses and individuals establish a strong online presence.
+                    </p>
+                    <div class="about-highlights">
+                        <div class="highlight-item">Custom Website Development</div>
+                        <div class="highlight-item">Business Websites</div>
+                        <div class="highlight-item">E-commerce Stores</div>
+                        <div class="highlight-item">Landing Pages</div>
+                        <div class="highlight-item">Custom Web Applications</div>
+                        <div class="highlight-item">Responsive Web Design</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-dark" id="projects">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-eyebrow">02 / SELECTED WORK</span>
+                    <h2>Featured <span class="accent">Projects.</span></h2>
+                    <p class="section-desc">Live websites and web applications built across estimating, e-commerce, business, real estate, and growth platforms.</p>
+                </div>
+
+                <div class="projects-list" id="projectsContainer"></div>
+            </div>
+        </section>
+
+        <section class="section section-light" id="services">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-eyebrow">03 / WHAT I OFFER</span>
+                    <h2 class="section-title-dark">Services<span class="accent-dark">.</span></h2>
+                    <p class="section-desc-dark">Focused web development services tailored for clarity, speed, and usability.</p>
+                </div>
+
+                <div class="services-grid">
+                    <article class="service-card reveal">
+                        <span class="service-num">01</span>
+                        <h3>Custom Website Development</h3>
+                        <p>Tailored websites built from scratch to match your brand, goals, and functional needs.</p>
+                    </article>
+                    <article class="service-card reveal">
+                        <span class="service-num">02</span>
+                        <h3>Business Website Development</h3>
+                        <p>Professional company websites featuring clear services, trust signals, and contact flows.</p>
+                    </article>
+                    <article class="service-card reveal">
+                        <span class="service-num">03</span>
+                        <h3>E-commerce Website Development</h3>
+                        <p>Online stores with organized product listings, smooth navigation, and responsive layouts.</p>
+                    </article>
+                    <article class="service-card reveal">
+                        <span class="service-num">04</span>
+                        <h3>Landing Page Design</h3>
+                        <p>Focused promotional pages structured to clearly present offers and capture inquiries.</p>
+                    </article>
+                    <article class="service-card reveal">
+                        <span class="service-num">05</span>
+                        <h3>Website Redesign</h3>
+                        <p>Modernizing existing sites with cleaner layouts, better readability, and mobile polish.</p>
+                    </article>
+                    <article class="service-card reveal">
+                        <span class="service-num">06</span>
+                        <h3>Responsive Web Design</h3>
+                        <p>Consistent, fluid interfaces that work cleanly across desktop, tablet, and mobile screens.</p>
+                    </article>
+                    <article class="service-card reveal service-card-wide">
+                        <span class="service-num">07</span>
+                        <h3>Custom Web Applications</h3>
+                        <p>Interactive web tools and database-driven workflows powered by PHP, MySQL, and JavaScript.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-dark" id="skills">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-eyebrow">04 / TECHNOLOGY STACK</span>
+                    <h2>Skills &amp; <span class="accent">Technologies.</span></h2>
+                    <p class="section-desc">Core technologies and capabilities I use to design and build modern websites.</p>
+                </div>
+
+                <div class="skills-grid">
+                    <div class="skill-card reveal"><span class="skill-code">&lt;/&gt;</span><h3>HTML5</h3><p>Semantic Web Structure</p></div>
+                    <div class="skill-card reveal"><span class="skill-code">CSS</span><h3>CSS3</h3><p>Modern Layout &amp; Styling</p></div>
+                    <div class="skill-card reveal"><span class="skill-code">JS</span><h3>JavaScript</h3><p>Frontend Interactivity</p></div>
+                    <div class="skill-card reveal"><span class="skill-code">PHP</span><h3>PHP</h3><p>Backend Development</p></div>
+                    <div class="skill-card reveal"><span class="skill-code">SQL</span><h3>MySQL</h3><p>Database Management</p></div>
+                    <div class="skill-card reveal"><span class="skill-code">WP</span><h3>WordPress</h3><p>CMS &amp; Business Sites</p></div>
+                    <div class="skill-card reveal"><span class="skill-code">UI</span><h3>Responsive Design</h3><p>Mobile-First Layouts</p></div>
+                    <div class="skill-card reveal"><span class="skill-code">FE</span><h3>Frontend Dev</h3><p>Clean User Interfaces</p></div>
+                    <div class="skill-card reveal"><span class="skill-code">BE</span><h3>Backend Dev</h3><p>Server-Side Logic</p></div>
+                    <div class="skill-card reveal"><span class="skill-code">EC</span><h3>E-commerce Dev</h3><p>Online Store Solutions</p></div>
+                    <div class="skill-card reveal"><span class="skill-code">LP</span><h3>Landing Pages</h3><p>Conversion-Ready Design</p></div>
+                    <div class="skill-card reveal"><span class="skill-code">BW</span><h3>Business Websites</h3><p>Brand &amp; Lead Focused</p></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-dark contact-section" id="contact">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info reveal">
+                        <span class="section-eyebrow">05 / GET IN TOUCH</span>
+                        <h2>Let's build something <span class="accent">that ships.</span></h2>
+                        <p class="section-desc">Have a website idea, redesign, or custom project in mind? Reach out directly or send a message.</p>
+
+                        <div class="contact-links" id="contactLinksContainer"></div>
+                    </div>
+
+                    <form class="contact-form reveal" id="contactForm" novalidate>
+                        <div class="form-row">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" placeholder="Your name" required>
+                        </div>
+                        <div class="form-row">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                        </div>
+                        <div class="form-row">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" placeholder="Website project inquiry" required>
+                        </div>
+                        <div class="form-row">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="4" placeholder="Tell me about your project..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Send Message <span aria-hidden="true">↗</span></button>
+                        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-top">
+                <a href="#home" class="brand">
+                    <svg class="brand-logo-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="32" height="32" fill="none" aria-hidden="true">
+                        <defs>
+                            <linearGradient id="hzGradF" x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+                                <stop stop-color="#22d3ee"/>
+                                <stop offset="1" stop-color="#2563eb"/>
+                            </linearGradient>
+                        </defs>
+                        <path d="M24 4L9 13V19L24 10L35 16.5L39 14L24 4Z" fill="url(#hzGradF)"/>
+                        <path d="M9 26L24 17L39 26V32L24 23L9 32V26Z" fill="url(#hzGradF)"/>
+                        <path d="M9 35L24 44L39 35V29L24 38L9 29V35Z" fill="url(#hzGradF)"/>
+                        <rect x="21.5" y="25.5" width="5" height="5" transform="rotate(45 24 28)" fill="#22d3ee"/>
+                        <rect x="38" y="8" width="4" height="4" fill="#22d3ee"/>
+                        <rect x="42" y="13" width="3" height="3" fill="#38bdf8"/>
+                    </svg>
+                    <span class="brand-name">HAMZA<span class="accent">.</span></span>
+                </a>
+                <p>Full Stack Web Developer · Working with Clients Worldwide</p>
+                <p>© <span id="currentYear"></span> Hamza. All rights reserved.</p>
+            </div>
+            <div class="footer-watermark" aria-hidden="true">HAMZA</div>
+        </div>
+    </footer>
+
+    <div class="wa-float-widget" id="waWidget">
+        <div class="wa-quick-replies" id="waQuickReplies">
+            <div class="wa-msg-bubble" id="waRotatingMsg">Looking for a professional website?</div>
+            <a href="https://wa.me/923205421126?text=Hi%20Hamza%2C%20I%20have%20a%20question%20about%20a%20website%20project." target="_blank" rel="noopener noreferrer" class="wa-pill-btn">I have a question</a>
+            <a href="https://wa.me/923205421126?text=Hi%20Hamza%2C%20can%20you%20tell%20me%20more%20about%20your%20services%20and%20pricing%3F" target="_blank" rel="noopener noreferrer" class="wa-pill-btn">Tell me more</a>
+        </div>
+
+        <button type="button" class="wa-fab" id="waToggle" aria-label="Chat on WhatsApp" aria-expanded="false">
+            <span class="wa-badge">1</span>
+            <svg viewBox="0 0 32 32" width="32" height="32" fill="currentColor" aria-hidden="true">
+                <path d="M16.004 3C8.828 3 3 8.828 3 16.004c0 2.293.6 4.53 1.738 6.504L3 29l6.652-1.744a12.95 12.95 0 0 0 6.352 1.652h.005C23.184 28.908 29 23.08 29 15.904 29 8.828 23.18 3 16.004 3zm0 23.62c-1.99 0-3.94-.535-5.64-1.545l-.405-.24-4.19 1.098 1.118-4.085-.264-.42a10.57 10.57 0 0 1-1.622-5.63C5.001 10.02 9.93 5.09 16.008 5.09c6.074 0 11 4.93 11 11.005 0 6.074-4.926 10.525-11.004 10.525zm6.03-7.92c-.33-.166-1.956-.965-2.26-1.075-.302-.11-.523-.166-.743.165-.22.33-.853 1.075-1.046 1.296-.193.22-.386.248-.716.082-.33-.165-1.394-.514-2.655-1.638-.98-.875-1.643-1.956-1.836-2.286-.193-.33-.02-.51.145-.674.15-.148.33-.385.496-.578.165-.193.22-.33.33-.55.11-.22.055-.413-.028-.578-.083-.165-.743-1.792-1.018-2.453-.268-.644-.54-.557-.743-.567-.192-.01-.413-.012-.633-.012-.22 0-.578.082-.88.413-.303.33-1.156 1.13-1.156 2.756 0 1.626 1.184 3.197 1.35 3.417.165.22 2.33 3.558 5.644 4.988.788.34 1.404.544 1.884.696.792.252 1.512.216 2.082.13.635-.095 1.956-.8 2.232-1.572.275-.772.275-1.434.193-1.572-.083-.138-.303-.22-.633-.385z"/>
+            </svg>
+        </button>
+    </div>
+
+</body>
+</html>
